@@ -1,0 +1,117 @@
+{
+  "person": {
+    "name": "Demo twin",
+    "subject": "woman",
+    "language": "en",
+    "trigger": "sosie_demo",
+    "description": "an entirely fictional woman in her early thirties, warm olive skin, hazel eyes, shoulder-length dark brown wavy hair, a small mole above the left lip; she does not resemble any celebrity or real person",
+    "identityLocks": [
+      "shoulder-length dark brown wavy hair",
+      "small mole above the left lip"
+    ],
+    "identityLockWhy": "The two traits a still most often loses: kept in every prompt."
+  },
+  "settings": {
+    "resolution": "1K",
+    "thinking_level": "minimal",
+    "aspect_ratio": "3:4"
+  },
+  "photos": [
+    {
+      "id": "01",
+      "endpoint": "google/nano-banana-3",
+      "prompt": "Realistic smartphone portrait photo of an entirely fictional woman in her early thirties, warm olive skin, hazel eyes, shoulder-length dark brown wavy hair, a small mole above the left lip; she does not resemble any celebrity or real person. Frontal close-up, head and shoulders, looking straight at the camera, relaxed natural smile, plain light grey wall, soft window light, natural skin texture, no makeup filter, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79210/vYWd1LJT3oZlxmloFkOln_qkEHsTva.jpg",
+      "requestId": "01a2a2b9-aee0-7220-a89d-0bd7c902c27e",
+      "costUsd": 0.042691391
+    },
+    {
+      "id": "02",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Frontal close-up, warm smile, indoors by a window, morning light. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79213/rWtNgkpPTrC4x1vYgUMQW_XWf8YiAM.jpg",
+      "requestId": "01a2a2ba-1921-7731-b01c-53b9d8c657da",
+      "costUsd": 0.044804723
+    },
+    {
+      "id": "03",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Frontal head and shoulders, outdoors in a park, overcast daylight, beige trench coat. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79214/anVGxF2zuKlBcAQLNcaqO_r9KsCbMG.jpg",
+      "requestId": "01a2a2ba-41bc-7970-aa02-d693481e751b",
+      "costUsd": 0.04437416
+    },
+    {
+      "id": "04",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Three-quarter view turned to her left, head and shoulders, inside a café, warm light. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79215/y0NwBEYztPBx1-YsB2NFo_5tf8UQWW.jpg",
+      "requestId": "01a2a2ba-664c-7d83-a5a4-75f3ac1a7a8d",
+      "costUsd": 0.049124462
+    },
+    {
+      "id": "05",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Three-quarter view turned to her right, close-up, in a kitchen, daylight. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79217/PpIk-NodPtGP6BBjXitVz_vU33lEqk.jpg",
+      "requestId": "01a2a2ba-ae2b-7010-9b81-91b50d71da2f",
+      "costUsd": 0.044827661
+    },
+    {
+      "id": "06",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Left profile, close-up, against a plain white wall, soft light. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79218/pMVRGKzyNkMM1hIjhzXSd_WFJnu12E.jpg",
+      "requestId": "01a2a2ba-cdb8-74d1-b5ec-97bff3722abc",
+      "costUsd": 0.04468826
+    },
+    {
+      "id": "07",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Frontal, waist-up, standing in a living room, navy sweater. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab79219/TW72bRYEz-qLYC3fjjfkv_8iluV9E9.jpg",
+      "requestId": "01a2a2ba-fc94-76a3-89ed-dbbf30ed1b35",
+      "costUsd": 0.044891189
+    },
+    {
+      "id": "08",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Full body, frontal, standing on a city sidewalk, jeans and white sneakers, daylight. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab7921a/W4xcakPnJ-6_OuEQ_CTj4_wyO2P4pZ.jpg",
+      "requestId": "01a2a2bb-3328-7a03-a526-366d5ae22b74",
+      "costUsd": 0.044894717
+    },
+    {
+      "id": "09",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Frontal close-up, laughing, outdoors at golden hour. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab7921b/XR3GBeeF0CnP6WJ6mEbz1_arHBNxlA.jpg",
+      "requestId": "01a2a2bb-5cc1-7e51-85b5-c9902d3c22db",
+      "costUsd": 0.044788844
+    },
+    {
+      "id": "10",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Three-quarter view, waist-up, sitting at a desk with a laptop, office light. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab7921c/loc3a82q27QpUzTf3Jq3N_pV49Kf2l.jpg",
+      "requestId": "01a2a2bb-8118-7a31-9df9-dad5e4a30184",
+      "costUsd": 0.045235283
+    },
+    {
+      "id": "11",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Frontal head and shoulders, green knit sweater, soft studio light, neutral background. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab7921d/4FWmCNhKv6vx76TCchqEf_eSftJB6O.jpg",
+      "requestId": "01a2a2bb-9df7-7d91-a2ab-c90084e43a99",
+      "costUsd": 0.044751785
+    },
+    {
+      "id": "12",
+      "endpoint": "google/nano-banana-3/edit",
+      "prompt": "The same woman as in the reference photo: identical face, hazel eyes, shoulder-length dark brown wavy hair and the small mole above her left lip. Right profile, waist-up, looking out of a window, daylight. Realistic smartphone photo, natural skin texture, sharp focus on the face, no text.",
+      "url": "https://v3b.fal.media/files/b/0ab7921e/uQKZ9Xto5qs1KJ-uvncI0_Dfy84kzv.jpg",
+      "requestId": "01a2a2bb-c268-7530-bd88-72c9d085e014",
+      "costUsd": 0.045330575
+    }
+  ]
+}

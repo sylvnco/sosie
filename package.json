@@ -1,0 +1,44 @@
+{
+  "name": "sosie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Your AI twin for short-form video: a model of you from your photos, vertical talking videos in batches, and an in-browser check that the face stays yours.",
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "node tools/copy-vendor.mjs",
+    "dev": "SOSIE_ALLOW_SERVER_KEY=1 next dev",
+    "dev:mock": "SOSIE_MOCK=1 next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "capture": "node tools/capture.mjs",
+    "demo:make": "node tools/make-demo-preset.mjs"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.11.0",
+    "@vladmandic/human": "3.3.6",
+    "lucide-react": "^1.95.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.27.0"
+}

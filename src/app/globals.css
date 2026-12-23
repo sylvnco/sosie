@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/*
+ * Night-time creator studio. Warm graphite ground, paper-white text, and one accent:
+ * the camera's tally-light red, kept for the primary action and for live states
+ * (recording, generating). Likeness verdicts have their own colours, never red.
+ */
+@theme {
+  --color-ground: #1b1917;
+  --color-panel: #23201d;
+  --color-raised: #2c2825;
+  --color-sunk: #151412;
+  --color-line: #3a3531;
+  --color-line-strong: #574f48;
+  --color-paper: #f3eee6;
+  --color-soft: #c7bfb3;
+  --color-faint: #a0968a;
+
+  --color-tally: #d9362b;
+  --color-tally-hover: #c22d23;
+  --color-tally-hot: #ff4a3d;
+  --color-tally-text: #ff7468;
+
+  --color-match: #6fcf97;
+  --color-drift: #f2b84b;
+  --color-none: #9eabc2;
+  --color-several: #c7a2f5;
+
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--color-ground);
+  color: var(--color-paper);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv01";
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-tally) 55%, transparent);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-paper);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Numbers that line up: costs, timecodes, scores. */
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* The tally light: a red dot that breathes while something is being made. */
+@keyframes tally {
+  0%,
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-tally-hot) 60%, transparent);
+  }
+  50% {
+    opacity: 0.55;
+    box-shadow: 0 0 0 5px transparent;
+  }
+}
+.tally-live {
+  animation: tally 1.4s ease-in-out infinite;
+}
+
+@keyframes caption-pop {
+  from {
+    transform: translateY(4px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.caption-pop {
+  animation: caption-pop 160ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hatched fill for frames with no verdict colour of their own (no face). */
+.hatch {
+  background-image: repeating-linear-gradient(135deg, currentColor 0 2px, transparent 2px 5px);
+}
